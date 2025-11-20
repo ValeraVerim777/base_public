@@ -1,1 +1,1 @@
-print(('Здаров'))
+print(('Hello, World!'))
